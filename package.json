@@ -1,0 +1,16 @@
+{
+  "name": "es.joymg.unity_utils",
+  "version": "0.0.1",
+  "displayName": "Unity Utils",
+  "description": "A set of editor and runtime tools for the Unity engine",
+  "unity": "2019.1",
+  "keywords": [
+    "joymg",
+    "utils"
+  ],
+  "author": {
+    "name": "Joymg",
+    "email": "joy.marquezg@gmail.com",
+    "url": "https://www.linkedin.com/in/joy-marquezg"
+  }
+}
